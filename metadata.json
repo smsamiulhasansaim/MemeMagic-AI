@@ -1,0 +1,7 @@
+{
+  "name": "MemeMagic AI",
+  "description": "An advanced AI-powered meme generator that uses Gemini to analyze images, suggest hilarious captions, and edit photos with natural language prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
